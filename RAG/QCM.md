@@ -1,0 +1,1 @@
+un passage pertinent, c'est ? un passage suffisant à répondre à la question

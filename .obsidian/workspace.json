@@ -435,12 +435,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Terraform/Projet.md",
+                "file": "RAG/QCM.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Projet"
+              "title": "QCM"
             }
           }
         ],
@@ -596,8 +596,10 @@
   },
   "active": "70c7511ab8d0a9db",
   "lastOpenFiles": [
-    "Terraform/CR.md",
+    "RAG/Brut.md",
+    "RAG/QCM.md",
     "Terraform/Projet.md",
+    "Terraform/CR.md",
     "Terraform/Brut.md",
     "Commandes utiles.md",
     "FYC/Réseau.md",
@@ -622,8 +624,6 @@
     "FYC/Définition Cloud Computing.md",
     "Terraform",
     "Projet Annuel - M2/Item to integrate.md",
-    "DevSecOps/Brut.md",
-    "RAG/Brut.md",
     "DevSecOps",
     "TOEIC",
     "Trafic Engineering",
