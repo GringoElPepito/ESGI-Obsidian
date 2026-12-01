@@ -62,3 +62,13 @@ Burn rate -> vitesse à laquelle le budget error est consommé
 ne pas se contenter d'un code HTTP 200 OK.
 
 Loki/Alloy pour les logs sur Kubernetes.
+Loki -> config/loki/loki.yaml
+
+Loki par défaut plafond à 1000 flux (1 flux = 1 étiquettes) donc faire attention à l'utilisation des labels (éviter de créer trop de labels différents).
+
+Pour le Game Day, potentiellement :
+- Potentiellement beaucoup de requête en statut 429 car mauvaise configuration
+
+RGPD :
+- Effacer toutes les données personnelles avant l'enregistrement des logs
+- Ne conserver le logs que le temps nécessaires au traitement -> Loki garde par défaut les logs pendant 24h
