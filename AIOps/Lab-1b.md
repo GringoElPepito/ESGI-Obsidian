@@ -6,5 +6,10 @@ sum(rate(traefik_service_requests_total{service="rag@file", code!="429"}[5m]))
 
 2.
 ```
-sum(rate(traefik_service_requests_total{service="rag@file", code=~"5.."}[8m]))
+(
+  sum(rate(traefik_service_requests_total{service="rag@file", code=~"5.."}[5m]))
+  or vector(0)
+)
+/
+sum(rate(traefik_service_requests_total{service="rag@file", code!="429"}[5m]))
 ```
