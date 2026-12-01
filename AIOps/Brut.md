@@ -72,3 +72,8 @@ Pour le Game Day, potentiellement :
 RGPD :
 - Effacer toutes les données personnelles avant l'enregistrement des logs
 - Ne conserver le logs que le temps nécessaires au traitement -> Loki garde par défaut les logs pendant 24h
+
+Observabilité :
+- Métriques
+- Logs
+- Traces -> une trace suit une requête en bout en bout ; chaque étape est un span

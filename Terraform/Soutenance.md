@@ -4,4 +4,7 @@
 - Terraform TLS [ici](https://registry.terraform.io/providers/hashicorp/tls/latest)
 - Module AWS VPC [ici](https://registry.terraform.io/modules/terraform-aws-modules/vpc/aws/latest)
 - Module perso EC2 [ici](https://github.com/h-ok-o/terraform-aws-ec2)
-- Ansible AWS SSM Connect
+- Ansible AWS SSM Connector [ici](https://docs.ansible.com/projects/ansible/latest/collections/amazon/aws/aws_ssm_connection.html)
+- Ansible AWS EC2 Inventory [ici](https://docs.ansible.com/projects/ansible/latest/collections/amazon/aws/aws_ec2_inventory.html)
+
+
