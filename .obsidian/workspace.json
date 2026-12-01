@@ -435,12 +435,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Terraform/Soutenance.md",
+                "file": "AIOps/Accès.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Soutenance"
+              "title": "Accès"
             }
           }
         ],
@@ -596,8 +596,10 @@
   },
   "active": "70c7511ab8d0a9db",
   "lastOpenFiles": [
-    "Terraform/Brut.md",
+    "AIOps/Brut.md",
+    "AIOps/Accès.md",
     "Terraform/Soutenance.md",
+    "Terraform/Brut.md",
     "Sans titre.md",
     "RAG/QCM.md",
     "Terraform/CR.md",
@@ -610,7 +612,6 @@
     "Anglais.md",
     "Sans titre 2.md",
     "Sans titre 1.md",
-    "AIOps/Brut.md",
     "AIOps",
     "FYC/Note poster scientifique.md",
     "FYC/Fiche Scientifique.md",
@@ -623,7 +624,6 @@
     "FYC/Présentation équipe.md",
     "FYC/Définition Cloud Computing.md",
     "Terraform",
-    "Projet Annuel - M2/Item to integrate.md",
     "DevSecOps",
     "TOEIC",
     "Trafic Engineering",
