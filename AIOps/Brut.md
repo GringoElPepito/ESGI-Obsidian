@@ -60,3 +60,5 @@ Lorsque celui-ci est atteint on stoppe tous les déploiements et on travail sur 
 Burn rate -> vitesse à laquelle le budget error est consommé
 
 ne pas se contenter d'un code HTTP 200 OK.
+
+Loki/Alloy pour les logs sur Kubernetes.
