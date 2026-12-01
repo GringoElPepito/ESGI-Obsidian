@@ -13,3 +13,7 @@ sum(rate(traefik_service_requests_total{service="rag@file", code!="429"}[5m]))
 /
 sum(rate(traefik_service_requests_total{service="rag@file", code!="429"}[5m]))
 ```
+
+Utilisation de requête PromQL dans Grafana
+
+Dans Grafana Explorer choisir le moteur sous-jacent (Prometheus, Loki etc...)
