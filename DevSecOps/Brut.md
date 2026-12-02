@@ -15,3 +15,15 @@ Pre-hooks lançant un script avant le push d'un commit pour détecter les fuites
 Utilisation d'un coffre-fort centralisé OpenBao, HashiCorp Vault.
 
 On teste une sous-branche
+
+Outil d'analyse de code Static (SAST) :
+- Semgrep
+- Sonar Cloud/Qube
+
+Outil d'analyse IaC :
+- gitleaks -> Vérification des fuites de mot de passe
+- checkov -> 
+- trivy ->
+
+Intégrer des tests :
+- Qualité de code
