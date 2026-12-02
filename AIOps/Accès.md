@@ -1,5 +1,5 @@
 - Orion plateforme de LAB : http://localhost:8088/
-- Grafna : http://localhost:3000/
+- Grafana : http://localhost:3000/
 - Traefik : https://localhost:8443
 - Prometheus : http://127.0.0.1:9090/
 - AlertManager : http://127.0.0.1:9093
