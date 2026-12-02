@@ -27,3 +27,12 @@ worker_last_success_timestamp_seconds -> timestamp du dernier cycle valide
 time() - worker_last_success_timestamp_seconds
 ```
 
+# Etape 3
+
+```
+Je vais vérifier que l'alerte OrionSLOQualiteTicket ne se déclenche pas. Si elle se déclenche je regarderais la Fraîcheur de l'indexation.
+```
+
+```
+(sum(rate(quality_reference_checks_total{result="bad"}[15m])) / sum(rate(quality_reference_checks_total[15m]))) > 0.1 and sum(increase(quality_reference_checks_total[15m]))
+```
