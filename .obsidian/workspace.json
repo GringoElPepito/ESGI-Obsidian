@@ -435,12 +435,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "AIOps/Lab-1b.md",
+                "file": "AIOps/Lab-2a.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Lab-1b"
+              "title": "Lab-2a"
             }
           }
         ],
@@ -596,11 +596,12 @@
   },
   "active": "70c7511ab8d0a9db",
   "lastOpenFiles": [
+    "AIOps/Lab-1b.md",
+    "AIOps/Lab-2a.md",
     "AIOps/Accès.md",
     "AIOps/Brut.md",
     "Terraform/Soutenance.md",
     "Terraform/Projet.md",
-    "AIOps/Lab-1b.md",
     "Terraform/Brut.md",
     "Sans titre.md",
     "RAG/QCM.md",
@@ -622,7 +623,6 @@
     "FYC/TP3 - KNative.md",
     "FYC/Setup TALOS.md",
     "FYC/Physique - Stockage, Calculs.md",
-    "FYC/Présentation équipe.md",
     "Terraform",
     "DevSecOps",
     "TOEIC",
