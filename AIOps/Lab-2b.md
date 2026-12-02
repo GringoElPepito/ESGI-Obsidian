@@ -36,3 +36,9 @@ Je vais vérifier que l'alerte OrionSLOQualiteTicket ne se déclenche pas. Si el
 ```
 (sum(rate(quality_reference_checks_total{result="bad"}[15m])) / sum(rate(quality_reference_checks_total[15m]))) > 0.1 and sum(increase(quality_reference_checks_total[15m]))
 ```
+
+
+# Etape 4
+```
+sum by (outcome) (count_over_time({service="worker"} | json [10m]))
+```
