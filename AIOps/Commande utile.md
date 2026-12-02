@@ -5,7 +5,7 @@ Redémarrer Loki
 docker compose -f compose/docker-compose.yml restart loki
 ```
 
-Redémarrer Alloy
+Redémarrer Alloy -> (A faire après modification du fichier `config.alloy`) 
 ```bash
 docker compose -f compose/docker-compose.yml restart alloy
 ```
