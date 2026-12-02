@@ -24,5 +24,5 @@ Champ `worker_*` renvoyant un timestamp :
 worker_last_success_timestamp_seconds -> timestamp du dernier cycle valide
 
 ```
-
+time() - worker_last_success_timestamp_seconds
 ```
