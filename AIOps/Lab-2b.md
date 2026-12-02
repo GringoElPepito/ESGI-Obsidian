@@ -20,3 +20,9 @@ sum(sum_over_time({service="worker"} | json | unwrap docs_processed | __error__=
 Champ `worker_*` renvoyant un timestamp :
 - worker_last_success_timestamp_seconds
 - worker_documents_indexed_created
+
+worker_last_success_timestamp_seconds -> timestamp du dernier cycle valide
+
+```
+
+```
