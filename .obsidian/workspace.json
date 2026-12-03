@@ -435,12 +435,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "AIOps/Lab-3.md",
+                "file": "AIOps/Lab-4b.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Lab-3"
+              "title": "Lab-4b"
             }
           }
         ],
@@ -596,15 +596,16 @@
   },
   "active": "70c7511ab8d0a9db",
   "lastOpenFiles": [
+    "AIOps/Accès.md",
+    "AIOps/Lab-4b.md",
+    "AIOps/Lab-3.md",
     "AIOps/Lab-2b.md",
     "AIOps/Game Day.md",
     "AIOps/Brut.md",
     "AIOps/Lab-4a.md",
-    "AIOps/Lab-3.md",
     "AIOps/Commande utile.md",
     "AIOps/Lab-2a.md",
     "AIOps/Lab-1b.md",
-    "AIOps/Accès.md",
     "DevSecOps/Brut.md",
     "Terraform/Soutenance.md",
     "Terraform/Projet.md",
@@ -622,7 +623,6 @@
     "Sans titre 1.md",
     "AIOps",
     "FYC/Note poster scientifique.md",
-    "FYC/Fiche Scientifique.md",
     "Terraform",
     "DevSecOps",
     "TOEIC",
