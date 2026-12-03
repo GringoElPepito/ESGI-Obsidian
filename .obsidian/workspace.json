@@ -435,12 +435,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "AIOps/Commande utile.md",
+                "file": "AIOps/Lab-4b.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Commande utile"
+              "title": "Lab-4b"
             }
           }
         ],
@@ -596,14 +596,14 @@
   },
   "active": "70c7511ab8d0a9db",
   "lastOpenFiles": [
+    "AIOps/Brut.md",
+    "AIOps/Commande utile.md",
     "AIOps/Lab-4b.md",
     "AIOps/Accès.md",
     "AIOps/Lab-3.md",
     "AIOps/Lab-2b.md",
     "AIOps/Game Day.md",
-    "AIOps/Brut.md",
     "AIOps/Lab-4a.md",
-    "AIOps/Commande utile.md",
     "AIOps/Lab-2a.md",
     "AIOps/Lab-1b.md",
     "DevSecOps/Brut.md",

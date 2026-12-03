@@ -77,3 +77,5 @@ Observabilité :
 - Métriques
 - Logs
 - Traces -> une trace suit une requête en bout en bout ; chaque étape est un span
+
+corriger les requête dans l'archive
