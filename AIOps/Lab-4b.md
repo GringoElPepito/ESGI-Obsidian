@@ -19,8 +19,8 @@ Réponse après `make rca`
 
 | Hypothèse | Composant accusé                                                                                         | Ce que mesure sa preuve | Écart par rapport à la valeur normale ?                   | La cause décrit-elle cet écart ? |
 | --------- | -------------------------------------------------------------------------------------------------------- | ----------------------- | --------------------------------------------------------- | -------------------------------- |
-| 1         | postgres-link Duree requetes gateway par backend et route s'allonge, alors que le serveur distant reste  | cf.1                    | Aucun écart                                               |                                  |
-| 2         | postgres-link Traces lentes POST /ask avec cible postgres:5432, alors que le serveur distant reste rapid | cf.2                    | Multiplication 2 à 3 des temps de traitement des requêtes |                                  |
+| 1         | postgres-link Duree requetes gateway par backend et route s'allonge, alors que le serveur distant reste  | cf.1                    | Aucun écart                                               | Non                              |
+| 2         | postgres-link Traces lentes POST /ask avec cible postgres:5432, alors que le serveur distant reste rapid | cf.2                    | Multiplication 2 à 3 des temps de traitement des requêtes | Oui                              |
 
 1.
 ```
