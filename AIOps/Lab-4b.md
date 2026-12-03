@@ -10,3 +10,7 @@ Temps transation DB =~ 0.0005s
 
 
 Plus long span -> 1.25s POST sur /api/chat
+
+
+Augmentation du temps retrieval
+orion-rag SELECT x100 sur la durée de 5ms à 500ms
