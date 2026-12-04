@@ -31,3 +31,5 @@ histogram_quantile(0.95, sum by (le, backend, route) (rate(gateway_request_durat
 ```
 { name = "POST /ask" && duration > 2500ms }
 ```
+
+
