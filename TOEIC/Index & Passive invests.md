@@ -22,6 +22,8 @@ Mutual funds, index funds ETF
 
 - index fund copy a index
 
-- ETF -> exchange-traded fund, fund listed on a stock exchange 
+- ETF -> exchange-traded fund, fund listed on a stock exchange. It works like any other shares, so you can buy or sell it during the day through a brokerage account. The most part of ETF are passive because they just track index, but there is also active ETF.
+
+- Index what you buy, ETF
 
 Expense ratio
