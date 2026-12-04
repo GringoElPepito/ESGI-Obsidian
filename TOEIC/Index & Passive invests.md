@@ -1,9 +1,18 @@
 Intro
 - presentation
 
+- ten thousands euros to invest in thirty years
+	- find winning comapny
+	- buy small piece of every larg company
+
 Active vs Passive
 - Active -> beat the market
+	- financial reports
+	- executives
+	- studies company
 - Passive -> match it
+	- follow a published list
+	- it's market tracking
 
 - Active is like searching a needle in a haystack
 - Passive is like owning the whole haystack
@@ -25,10 +34,10 @@ Mutual funds, index funds ETF
 
 - ETF -> exchange-traded fund, fund listed on a stock exchange. It works like any other shares, so you can buy or sell it during the day through a brokerage account. The most part of ETF are passive because they just track index, but there is also active ETF.
 
-- Index what your fund does, ETF and mutual fund define how it is packaged.
+- Index what your fund does, ETF and mutual fund define how it is packaged. Before buying check both
 
 Expense ratio
-- Cost that you pay every year to have your fund. Is a percentage of all the money that you have in it.It easy to ignore it, because you don't receive any bill about it
+- Cost that you pay every year to have your fund. Is a percentage of all the money that you have in it. It easy to ignore it, because you don't receive any bill about it
 
 - US averages for 2025
 
