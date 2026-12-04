@@ -435,12 +435,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Projet Annuel - M2/Project Directory.md",
+                "file": "TOEIC/Index & Passive invests.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Project Directory"
+              "title": "Index & Passive invests"
             }
           }
         ],
@@ -596,8 +596,11 @@
   },
   "active": "70c7511ab8d0a9db",
   "lastOpenFiles": [
-    "AIOps/Lab-4b.md",
+    "TOEIC/New Oral.md",
+    "TOEIC/Index & Passive invests.md",
+    "Anglais.md",
     "Projet Annuel - M2/Project Directory.md",
+    "AIOps/Lab-4b.md",
     "AIOps/Brut.md",
     "AIOps/Commande utile.md",
     "AIOps/Accès.md",
@@ -619,9 +622,6 @@
     "Board.md",
     "ToDo Fast.md",
     "Untitled Kanban.md",
-    "Anglais.md",
-    "Sans titre 2.md",
-    "Sans titre 1.md",
     "AIOps",
     "Terraform",
     "DevSecOps",
