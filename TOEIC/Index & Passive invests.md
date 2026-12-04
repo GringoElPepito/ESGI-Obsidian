@@ -18,6 +18,10 @@ Index
 
 
 Mutual funds, index funds ETF
-- Mutual fund gather money from many investors and invest 
+- Mutual fund gather money from many investors and invests it together
+
+- index fund copy a index
+
+- ETF -> exchange-traded fund, fund listed on a stock exchange 
 
 Expense ratio
