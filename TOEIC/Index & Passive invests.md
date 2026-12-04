@@ -5,6 +5,8 @@ Active vs Passive
 - Active -> beat the market
 - Passive -> match it
 
+- Active is like searching a needle in a haystack
+- Passive is like owning the whole haystack
 
 Index
 - list of securities follow how market/part of market is performing. measuring tool not a share
@@ -26,7 +28,7 @@ Mutual funds, index funds ETF
 - Index what your fund does, ETF and mutual fund define how it is packaged.
 
 Expense ratio
-- Cost that you pay every year to have your fund. Is a percentage of all that you own.It easy to ignore it, because you don't receive any bill about it
+- Cost that you pay every year to have your fund. Is a percentage of all the money that you have in it.It easy to ignore it, because you don't receive any bill about it
 
 - US averages for 2025
 
@@ -36,3 +38,4 @@ Expense ratio
 
 - index fund cheaper because they need much less work to be trade
 
+Now you have all the core concepts there is still a question : does paying more for an expert get you better results ? Julien, over to you
