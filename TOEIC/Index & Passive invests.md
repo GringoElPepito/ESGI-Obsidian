@@ -16,7 +16,6 @@ Index
 - Both weighted by market capitalisation. Bigger company bigger is the part of this comapny on the index
 
 
-
 Mutual funds, index funds ETF
 - Mutual fund gather money from many investors and invests it together
 
@@ -24,6 +23,9 @@ Mutual funds, index funds ETF
 
 - ETF -> exchange-traded fund, fund listed on a stock exchange. It works like any other shares, so you can buy or sell it during the day through a brokerage account. The most part of ETF are passive because they just track index, but there is also active ETF.
 
-- Index what you buy, ETF
+- Index what your fund does, ETF and mutual fund define how it is packaged.
 
 Expense ratio
+- Cost that you pay every year to have your fund. Is a percentage of all that you own.It easy to ignore it, because you don't receive any bill about it
+
+- US averages for 2025
