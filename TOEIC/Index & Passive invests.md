@@ -29,3 +29,10 @@ Expense ratio
 - Cost that you pay every year to have your fund. Is a percentage of all that you own.It easy to ignore it, because you don't receive any bill about it
 
 - US averages for 2025
+
+- Read and explain numbers
+
+- In the most part of European markets, active fund fees are higher still
+
+- index fund cheaper because they need much less work to be trade
+
