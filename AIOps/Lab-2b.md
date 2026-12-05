@@ -15,7 +15,7 @@ Requête 3
 sum(sum_over_time({service="worker"} | json | unwrap docs_processed | __error__="" [10m]))
 ```
 
-# Etape 2
+# Etape 2x
 
 Champ `worker_*` renvoyant un timestamp :
 - worker_last_success_timestamp_seconds
