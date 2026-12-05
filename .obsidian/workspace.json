@@ -435,44 +435,16 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "RAG/QCM.md",
+                "file": "AIOps/Accès.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "QCM"
-            }
-          },
-          {
-            "id": "b3136a304711bd11",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "FYC/Physique - Stockage, Calculs.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Physique - Stockage, Calculs"
-            }
-          },
-          {
-            "id": "37bfa240c9732c2a",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Sans titre 1.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Sans titre 1"
+              "title": "Accès"
             }
           }
         ],
-        "currentTab": 33
+        "currentTab": 31
       }
     ],
     "direction": "vertical"
@@ -622,30 +594,30 @@
       "obsidian-kanban:Create new board": false
     }
   },
-  "active": "37bfa240c9732c2a",
+  "active": "70c7511ab8d0a9db",
   "lastOpenFiles": [
     "Sans titre 1.md",
-    "FYC/Physique - Stockage, Calculs.md",
-    "TOEIC/Index & Passive invests.md",
-    "Projet Annuel - M2/Project Directory.md",
-    "FYC/glossaire.md",
-    "FYC/Présentation équipe.md",
-    "RAG/QCM.md",
-    "Terraform/Soutenance.md",
-    "AIOps/Lab-4b.md",
-    "AIOps/Lab-4a.md",
-    "AIOps/Lab-3.md",
     "AIOps/Lab-2b.md",
+    "AIOps/Accès.md",
+    "TOEIC/Index & Passive invests.md",
+    "TOEIC/New Oral.md",
+    "Anglais.md",
+    "Projet Annuel - M2/Project Directory.md",
+    "AIOps/Lab-4b.md",
+    "AIOps/Brut.md",
+    "AIOps/Commande utile.md",
+    "AIOps/Lab-3.md",
+    "AIOps/Game Day.md",
+    "AIOps/Lab-4a.md",
     "AIOps/Lab-2a.md",
     "AIOps/Lab-1b.md",
-    "AIOps/Game Day.md",
-    "AIOps/Commande utile.md",
-    "AIOps/Accès.md",
-    "Sans titre.md",
-    "RAG/Brut.md",
+    "DevSecOps/Brut.md",
+    "Terraform/Soutenance.md",
     "Terraform/Projet.md",
-    "Terraform/CR.md",
     "Terraform/Brut.md",
+    "Sans titre.md",
+    "RAG/QCM.md",
+    "Terraform/CR.md",
     "Commandes utiles.md",
     "FYC/Réseau.md",
     "Board.md",
