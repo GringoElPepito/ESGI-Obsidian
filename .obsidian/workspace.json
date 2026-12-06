@@ -435,12 +435,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "FYC/Note poster scientifique.md",
+                "file": "FYC/TP3 - OpenFaaS.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Note poster scientifique"
+              "title": "TP3 - OpenFaaS"
             }
           }
         ],
@@ -596,6 +596,7 @@
   },
   "active": "70c7511ab8d0a9db",
   "lastOpenFiles": [
+    "FYC/Note poster scientifique.md",
     "AIOps/Accès.md",
     "Sans titre 1.md",
     "AIOps/Lab-2b.md",
@@ -621,7 +622,6 @@
     "Commandes utiles.md",
     "FYC/Réseau.md",
     "Board.md",
-    "ToDo Fast.md",
     "AIOps",
     "Terraform",
     "DevSecOps",
