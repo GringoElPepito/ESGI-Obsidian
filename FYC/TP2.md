@@ -41,7 +41,7 @@ export WORKER_IP=("172.16.0.101" "172.16.0.102" "172.16.0.103")
 talosctl get disks --insecure --nodes $MASTER_IP 
 
 # Génération des fichiers de configurtion
-talosctl gen config fyc --dns-domain k8s.lan --install-disk /dev/sda https://$MASTER_IP:6443 --additional-sans $MASTER_IP,master01.k8s.lan 
+talosctl gen config fyc --dns-domain kube.local --install-disk /dev/sda https://$MASTER_IP:6443 --additional-sans $MASTER_IP,master01.kube.local 
 
 # Appliquer la configuration généré sur le master pour la première fois
 talosctl apply-config --insecure --nodes $MASTER_IP --file controlplane.yaml
