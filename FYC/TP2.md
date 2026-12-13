@@ -35,7 +35,7 @@ Dans un shell taper les commandes suivantes :
 # Variable contenant l'IP du node Master
 export MASTER_IP=172.16.0.100 
 # Variable contenant les IP des nodes Worker
-export WORKER_IP=("172.16.0.101" "172.16.0.102" "172.16.0.103") 
+export WORKER_IP=("172.16.0.101","172.16.0.102","172.16.0.103") 
 
 # Récupération des disques
 talosctl get disks --insecure --nodes $MASTER_IP 
@@ -50,7 +50,7 @@ talosctl apply-config --insecure --nodes $MASTER_IP --file controlplane.yaml
 talosctl apply-config --insecure --nodes $WORKER_IP --file worker.yaml
 
 # Initialisation de ETCD et démarrage des composants du control-plane
-talosctl bootstrap --nodes $MASTER_IP --endpoints $MASTER_IP
+talosctl bootstrap --nodes $MASTER_IP --endpoints $MASTER_IP --talosconfig talosconfig
 
 # Récupération de la configuration kubectl
 talosctl kubeconfig --nodes $MASTER_IP
