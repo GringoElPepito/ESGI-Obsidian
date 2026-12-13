@@ -53,7 +53,7 @@ talosctl apply-config --insecure --nodes $WORKER_IP --file worker.yaml
 talosctl bootstrap --nodes $MASTER_IP --endpoints $MASTER_IP --talosconfig talosconfig
 
 # Récupération de la configuration kubectl
-talosctl kubeconfig --nodes $MASTER_IP
+talosctl kubeconfig --nodes $MASTER_IP --talosconfig talosconfig
 
 # déploiement des namespaces openfaas & openfaas-fn
 kubectl apply -f https://raw.githubusercontent.com/openfaas/faas-netes/master/namespaces.yml
