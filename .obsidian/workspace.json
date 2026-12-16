@@ -435,12 +435,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "FYC/Fiche Scientifique.md",
+                "file": "FYC/Resume.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Fiche Scientifique"
+              "title": "Resume"
             }
           }
         ],
@@ -596,6 +596,10 @@
   },
   "active": "70c7511ab8d0a9db",
   "lastOpenFiles": [
+    "FYC/Réseau.md",
+    "FYC/Définition Cloud Computing.md",
+    "FYC/Etat de l'art.md",
+    "FYC/Fiche Scientifique.md",
     "FYC/Resume.md",
     "FYC/TP2.md",
     "FYC/TP3 - KNative.md",
@@ -604,9 +608,6 @@
     "FYC/Setup TALOS.md",
     "FYC/Physique - Stockage, Calculs.md",
     "FYC/Présentation équipe.md",
-    "FYC/Etat de l'art.md",
-    "FYC/Fiche Scientifique.md",
-    "FYC/Définition Cloud Computing.md",
     "FYC/Note poster scientifique.md",
     "AIOps/Accès.md",
     "Sans titre 1.md",
@@ -621,7 +622,6 @@
     "AIOps/Lab-3.md",
     "AIOps/Game Day.md",
     "AIOps/Lab-4a.md",
-    "AIOps/Lab-2a.md",
     "AIOps",
     "Terraform",
     "DevSecOps",
