@@ -435,12 +435,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "FYC/TP2.md",
+                "file": "FYC/Resume.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "TP2"
+              "title": "Resume"
             }
           }
         ],
@@ -596,8 +596,9 @@
   },
   "active": "70c7511ab8d0a9db",
   "lastOpenFiles": [
-    "FYC/TP3 - KNative.md",
     "FYC/TP2.md",
+    "FYC/Resume.md",
+    "FYC/TP3 - KNative.md",
     "FYC/TP3 - OpenFaaS.md",
     "Cloud Day/Atelier RH.md",
     "FYC/Setup TALOS.md",
@@ -621,7 +622,6 @@
     "AIOps/Game Day.md",
     "AIOps/Lab-4a.md",
     "AIOps/Lab-2a.md",
-    "AIOps/Lab-1b.md",
     "AIOps",
     "Terraform",
     "DevSecOps",
