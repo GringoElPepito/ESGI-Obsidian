@@ -7,7 +7,7 @@
 
 # Physique
 
-Le but ici est de comprendre le fonctionnement et les caractéristiques des composants permettant de construire les serveurs.
+Le but ici est de comprendre le fonctionnement et les caractéristiques des composants permettant de construire les serveurs. Le matériel va définir 
 - CPU
 - RAM
 - Carte Mère
