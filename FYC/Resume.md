@@ -7,7 +7,11 @@
 
 # Physique
 
-Le but ici est de 
+Le but ici est de comprendre le fonctionnement et les caractéristiques des composants permettant de construire les serveurs. 
+- CPU
+- RAM
+- Carte Mère
+- 
 
 # Stockage
 
