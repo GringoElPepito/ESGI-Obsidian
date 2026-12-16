@@ -8,7 +8,7 @@
 # Physique
 
 Le but ici est de comprendre le fonctionnement et les caractéristiques des composants permettant de construire les serveurs.
-CPU
+- CPU
 - RAM
 - Carte Mère
 - Carte Réseau
