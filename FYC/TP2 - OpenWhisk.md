@@ -58,5 +58,17 @@ talosctl kubeconfig --nodes $MASTER_IP --talosconfig talosconfig
 
 # Etape 3 - Configuration du stockage
 Il faut dans un premier temps modifier la configuration machine Talos pour y ajouter un stockage local, vous pouvez :
-- Soit utiliser cette commande `talosctl -n $WORKER_IP edit machineconfig --talosconfig talosconfig`, puis ajouter la configuration patch-storage
-- 
+- Soit utiliser cette commande `talosctl -n $WORKER_IP edit machineconfig --talosconfig talosconfig`, puis ajouter la configuration `patch-storage.yaml`.
+- Soit vous créer un fichier contenant la configuration `patch-storage.yaml` puis lancer cette commande `talosctl -n $WORKER_IP patch machineconfig --patch @patch-storage.yaml --talosconfig talosconfig`
+
+`patch-storage.yaml`
+```YAML
+# patch-storage.yaml
+machine:
+  kubelet:
+    extraMounts:
+      - destination: /var/local-path-provisioner
+        type: bind
+        source: /var/local-path-provisioner
+        options: [bind, rshared, rw]
+```
