@@ -83,4 +83,16 @@ kubectl label ns local-path-storage pod-security.kubernetes.io/enforce=privilege
 
 # 
 kubectl patch sc local-path -p '{"metadata":{"annotations":{"storageclass.kubernetes.io/is-default-class":"true"}}}'
+
+# 
+kubectl create namespace openwhisk
+
+# 
+kubectl label namespace openwhisk pod-security.kubernetes.io/enforce=privileged
+
+# Labelisation des worker
+kubectl label nodes worker01.kube.local worker02.kube.local worker03.kube.local openwhisk-role=invoker
+
+# Labelisation des mastes
+kubectl label nodes worker01.kube.local worker02.kube.local worker03.kube.local openwhisk-role=invoker
 ```
