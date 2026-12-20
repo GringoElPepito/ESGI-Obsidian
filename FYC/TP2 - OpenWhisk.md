@@ -72,3 +72,15 @@ machine:
         source: /var/local-path-provisioner
         options: [bind, rshared, rw]
 ```
+
+Une fois fait exécuter les commandes suivantes :
+```bash
+# Application des configuration pour la création d'un stockage local
+kubectl apply -f https://raw.githubusercontent.com/rancher/local-path-provisioner/master/deploy/local-path-storage.yaml
+
+# 
+kubectl label ns local-path-storage pod-security.kubernetes.io/enforce=privileged
+
+# 
+kubectl patch sc local-path -p '{"metadata":{"annotations":{"storageclass.kubernetes.io/is-default-class":"true"}}}'
+```
