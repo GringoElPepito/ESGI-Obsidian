@@ -93,6 +93,6 @@ kubectl label namespace openwhisk pod-security.kubernetes.io/enforce=privileged
 # Labelisation des worker
 kubectl label nodes worker01.kube.local worker02.kube.local worker03.kube.local openwhisk-role=invoker
 
-# Labelisation des mastes
-kubectl label nodes worker01.kube.local worker02.kube.local worker03.kube.local openwhisk-role=invoker
+# Labelisation du Master
+kubectl label nodes master01.kube.local openwhisk-role=core
 ```
