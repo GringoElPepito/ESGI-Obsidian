@@ -29,8 +29,8 @@ Installer 4 VM Talos :
 
 Configurer le réseau des instances Talos 
 
-# Etape 2
-Dans un shell taper les commandes suivantes :
+# Etape 2 - Déploiement du cluster Kubernetes
+Dans le shell de votre machine d'administration taper les commandes suivantes :
 ```bash
 # Variable contenant l'IP du node Master
 export MASTER_IP=172.16.0.100 
@@ -55,3 +55,5 @@ talosctl bootstrap --nodes $MASTER_IP --endpoints $MASTER_IP --talosconfig talos
 # Récupération de la configuration kubectl
 talosctl kubeconfig --nodes $MASTER_IP --talosconfig talosconfig
 ```
+
+# Etape 3 - Configuration du stockage
