@@ -96,3 +96,4 @@ kubectl label nodes worker01.kube.local worker02.kube.local worker03.kube.local 
 # Labelisation du Master
 kubectl label nodes master01.kube.local openwhisk-role=core
 ```
+
