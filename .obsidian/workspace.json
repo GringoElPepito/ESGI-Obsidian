@@ -463,12 +463,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "FYC/TP2 - OpenWhisk.md",
+                "file": "FYC/TP3 - OpenFaaS.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "TP2 - OpenWhisk"
+              "title": "TP3 - OpenFaaS"
             }
           }
         ],
@@ -624,8 +624,8 @@
   },
   "active": "cdc5c2943a616b08",
   "lastOpenFiles": [
-    "FYC/TP2.md",
     "FYC/TP2 - OpenWhisk.md",
+    "FYC/TP2.md",
     "FYC/TP3 - KNative.md",
     "FYC/TP3 - OpenFaaS.md",
     "Sans titre 3.md",
