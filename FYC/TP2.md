@@ -69,6 +69,8 @@ helm upgrade openfaas --install openfaas/openfaas \
   --set generateBasicAuth=true \
   --set operator.create=true
 
+helm upgrade openfaas --install openfaas/openfaas --namespace openfaas --set functionNamespace=openfaas-fn --set generateBasicAuth=true --set operator.create=true
+
 # Vérification de l'état du déploiement
 kubectl rollout status -n openfaas deploy/gateway
 kubectl rollout status -n openfaas deploy/gateway-operator
