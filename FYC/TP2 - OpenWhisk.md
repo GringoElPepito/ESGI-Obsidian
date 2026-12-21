@@ -78,34 +78,26 @@ providers:
 
   kubernetesIngress:
     enabled: true
+    allowExternalNameServices: false
+
+rbac:
+  enabled: true
 
 service:
-  type: LoadBalancer
+  spec:
+    type: LoadBalancer
 
 ports:
   web:
     port: 8000
     exposedPort: 80
-    redirections:
-      entryPoint:
-        to: websecure
-        scheme: https
-        permanent: true
+    expose:
+      default: true
 
-  websecure:
-    port: 8443
-    exposedPort: 443
+ingressClass:
+  enabled: true
+  isDefaultClass: true
 
-ingressRoute:
-  dashboard:
-    enabled: false
-
-logs:
-  general:
-    level: INFO
-
-  access:
-    enabled: true
 ```
 
 Installation de Traefik :
