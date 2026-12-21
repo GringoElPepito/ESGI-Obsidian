@@ -56,7 +56,66 @@ talosctl bootstrap --nodes $MASTER_IP --endpoints $MASTER_IP --talosconfig talos
 talosctl kubeconfig --nodes $MASTER_IP --talosconfig talosconfig
 ```
 
-# Etape 3 - Configuration du stockage
+# Etape 3 - Configuration de l'Ingress
+
+Ajout du dépôt helm Traefik et création du namespace :
+```bash
+helm repo add traefik https://traefik.github.io/charts
+helm repo update
+
+kubectl create namespace traefik
+```
+
+Création du fichier `traefik-values.yaml` pour la configuration de Traefik:
+```YAML
+deployment:
+  replicas: 2
+
+providers:
+  kubernetesCRD:
+    enabled: true
+    allowCrossNamespace: false
+
+  kubernetesIngress:
+    enabled: true
+
+service:
+  type: LoadBalancer
+
+ports:
+  web:
+    port: 8000
+    exposedPort: 80
+    redirections:
+      entryPoint:
+        to: websecure
+        scheme: https
+        permanent: true
+
+  websecure:
+    port: 8443
+    exposedPort: 443
+
+ingressRoute:
+  dashboard:
+    enabled: false
+
+logs:
+  general:
+    level: INFO
+
+  access:
+    enabled: true
+```
+
+Installation de Traefik :
+```bash
+helm install traefik traefik/traefik \
+  --namespace traefik \
+  -f traefik-values.yaml
+```
+
+# Etape ? - Configuration du stockage
 Il faut dans un premier temps modifier la configuration machine Talos pour y ajouter un stockage local, vous pouvez :
 - Soit utiliser cette commande `talosctl -n $WORKER_IP edit machineconfig --talosconfig talosconfig`, puis ajouter la configuration `patch-storage.yaml`.
 - Soit vous créer un fichier contenant la configuration `patch-storage.yaml` puis lancer cette commande `talosctl -n $WORKER_IP patch machineconfig --patch @patch-storage.yaml --talosconfig talosconfig`
