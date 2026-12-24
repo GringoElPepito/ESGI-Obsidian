@@ -480,7 +480,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "FYC/TP2 - OpenWhisk.md",
+                "file": "FYC/TP2-README.md.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -488,7 +488,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "TP2 - OpenWhisk"
+              "title": "TP2-README.md"
             }
           }
         ],
@@ -644,8 +644,9 @@
   },
   "active": "8fed7b10b7ef130b",
   "lastOpenFiles": [
-    "FYC/TP2.md",
     "FYC/TP2 - OpenWhisk.md",
+    "FYC/TP2-README.md.md",
+    "FYC/TP2.md",
     "FYC/TP3 - OpenFaaS.md",
     "FYC/TP3 - KNative.md",
     "Sans titre 3.md",
@@ -669,7 +670,6 @@
     "Projet Annuel - M2/Project Directory.md",
     "AIOps/Lab-4b.md",
     "AIOps/Brut.md",
-    "AIOps/Commande utile.md",
     "AIOps",
     "Terraform",
     "DevSecOps",
