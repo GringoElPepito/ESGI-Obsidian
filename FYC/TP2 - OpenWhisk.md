@@ -27,7 +27,11 @@ Installer 4 VM Talos :
 	- Disk : 20Gb
 	- Network : Bridge
 
-Configurer le réseau des instances Talos 
+Configurer le réseau des instances Talos :
+- hostname
+- ip/cidr
+- gateway
+- dns
 
 # Etape 2 - Déploiement du cluster Kubernetes
 Dans le shell de votre machine d'administration taper les commandes suivantes :
