@@ -152,7 +152,7 @@ Il existe 3 mode d'accès :
 Stockage en mode bloc, toutes les données vont être découpés en paquets de taille fixe (bloc) possédant chacun sa propre adresse, permettant ainsi de modifier un bloc spécifique sans avoir à modifier entièrement le fichier qui y est lié. C'est le mode le plus bas niveau (proche de la machine) mais aussi le plus performant. 
 Les hautes performances et la faible latence sont par ailleurs ses avantages principaux, qui sont entres autres permis par la possibilité de modifier uniquement les blocs voulus et non le fichier en entier. 
 Un inconvénient majeur est qu'un espace de stockage par bloc est par défaut utilisable par une seule et unique instance. Il existe malgré tout des protocoles de stockage par bloc où des systèmes de fichiers intègrent des systèmes permettant un accès multiple à un espace de stockage par bloc unique, cela peut rendre la mise en place assez complexe. 
-Ce type de stockage excelle pour le stockage de Machine Virtuelle ou pour les base de données transactionnelles comme MySQL, PostgreSQL ou encore Oracle Database.
+Ce type de stockage excelle pour le stockage de Machine Virtuelle ou pour les bases de données transactionnelles comme MySQL, PostgreSQL ou encore Oracle Database.
 
 Stockage en mode fichier, les données sont ici directement représentés sous forme de fichier organisé en hiérarchie de dossiers. C'est le mode de stockage utilisé par les systèmes d'exploitations, il vient généralement se placer au dessus du stockage en mode bloc pour faciliter l'exploitation du stockage par un humain. 
 Ses principaux avantages sont les suivants :
