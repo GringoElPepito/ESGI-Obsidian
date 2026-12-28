@@ -480,7 +480,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "FYC/Relecture.md",
+                "file": "FYC/Physique - Stockage, Calculs.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -488,7 +488,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Relecture"
+              "title": "Physique - Stockage, Calculs"
             }
           }
         ],
@@ -644,10 +644,11 @@
   },
   "active": "8fed7b10b7ef130b",
   "lastOpenFiles": [
-    "Cloud Day/LinkedIn.md",
-    "FYC/Relecture.md",
-    "Cloud Day/Atelier RH.md",
+    "FYC/Orchestration.md",
     "FYC/Physique - Stockage, Calculs.md",
+    "FYC/Relecture.md",
+    "Cloud Day/LinkedIn.md",
+    "Cloud Day/Atelier RH.md",
     "FYC/Présentation équipe.md",
     "FYC/Resume.md",
     "FYC/TP2 - OpenWhisk.md",
@@ -669,7 +670,6 @@
     "TOEIC/Index & Passive invests.md",
     "TOEIC/New Oral.md",
     "Anglais.md",
-    "Projet Annuel - M2/Project Directory.md",
     "AIOps",
     "Terraform",
     "DevSecOps",
