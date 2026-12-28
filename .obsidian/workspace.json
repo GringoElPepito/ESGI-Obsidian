@@ -480,7 +480,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "FYC/Physique - Stockage, Calculs.md",
+                "file": "Cloud Day/LinkedIn.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -488,7 +488,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Physique - Stockage, Calculs"
+              "title": "LinkedIn"
             }
           }
         ],
@@ -644,6 +644,9 @@
   },
   "active": "8fed7b10b7ef130b",
   "lastOpenFiles": [
+    "Cloud Day/Atelier RH.md",
+    "Cloud Day/LinkedIn.md",
+    "FYC/Physique - Stockage, Calculs.md",
     "FYC/Présentation équipe.md",
     "FYC/Resume.md",
     "FYC/TP2 - OpenWhisk.md",
@@ -654,9 +657,7 @@
     "Sans titre 3.md",
     "Sans titre 4.md",
     "Sans titre 2.md",
-    "Cloud Day/Atelier RH.md",
     "FYC/Setup TALOS.md",
-    "FYC/Physique - Stockage, Calculs.md",
     "FYC/Etat de l'art.md",
     "FYC/Fiche Scientifique.md",
     "FYC/Définition Cloud Computing.md",
@@ -669,7 +670,6 @@
     "Anglais.md",
     "Projet Annuel - M2/Project Directory.md",
     "AIOps/Lab-4b.md",
-    "AIOps/Brut.md",
     "AIOps",
     "Terraform",
     "DevSecOps",
