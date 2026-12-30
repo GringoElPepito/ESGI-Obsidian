@@ -11,8 +11,8 @@ Le serverless peut s'avérer très utile mais n'est clairement pas pertinent pou
 
 Le modèle le plus courant du serverless est le FaaS (Function as a Service). C'est le modèle de serverless que nous déploierons au cours des différents travaux pratiques de ce cours.
 
-Le serverless se construit sur plusieurs composants
-- API Gateway
+Une plateforme serverless complète se construit grâce à plusieurs éléments :
+- Routage des requêtes, cette étape est assurer par la Gateway. Le but ici est de récupérer les requêtes entrantes, s'assurer que l'utilisateur a les droits nécessaires en l'authentifiant, déterminer la fonction à exécuter et enfin transmettre la requête à l'environnement d'exécution.
 - Runtime
 - Scheduler (planificateur), c'est lui qui se charge de déterminer sur quel serveur sera exécuté la fonction demandée.
 - Autoscaler, lui s'occupe de surveiller la charge du trafic et d'augmenter ou de réduire le nombre d'instance en exécution pour s'adapter au mieux à la quantité de requête. Il est possible de pousser cette notion plus loin avec le "Scale-to-Zero". Traditionnellement, même s'il n'y a aucune requête entrante pour une fonction A, on maintien une instance "tiède" qui est prête à traiter la prochaine requête. Cependant le serverless permet de se passer de cette instance et à la place de déployer en direct une instance lorsqu'il y a une nouvelle requête.
