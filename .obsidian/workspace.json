@@ -465,7 +465,10 @@
               "state": {
                 "file": "Sans titre 3.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "Sans titre 3"
