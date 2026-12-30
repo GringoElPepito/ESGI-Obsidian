@@ -13,6 +13,7 @@ Le modèle le plus courant du serverless est le FaaS (Function as a Service). C'
 
 Une plateforme serverless complète se construit grâce à plusieurs éléments :
 - Routage des requêtes, cette étape est assurer par la Gateway. Le but ici est de récupérer les requêtes entrantes, s'assurer que l'utilisateur a les droits nécessaires en l'authentifiant, déterminer la fonction à exécuter et enfin transmettre la requête à l'environnement d'exécution.
-- Runtime
 - Scheduler (planificateur), c'est lui qui se charge de déterminer sur quel serveur sera exécuté la fonction demandée.
 - Autoscaler, lui s'occupe de surveiller la charge du trafic et d'augmenter ou de réduire le nombre d'instance en exécution pour s'adapter au mieux à la quantité de requête. Il est possible de pousser cette notion plus loin avec le "Scale-to-Zero". Traditionnellement, même s'il n'y a aucune requête entrante pour une fonction A, on maintien une instance "tiède" qui est prête à traiter la prochaine requête. Cependant le serverless permet de se passer de cette instance et à la place de déployer en direct une instance lorsqu'il y a une nouvelle requête.
+- Environnement d'exécution, c'est un espace isolé, généralement un conteneur, qui va servir à accueillir la fonction et ses dépendances (Runtime, modules etc...) pour pouvoir l'exécuter. Le fournisseur du Fa
+- Runtime, c'est le moteur qui va permettre au code de fonctionner, dans le cas d'une fonction python, il est impossible d'exécuter celle-ci si Python n'est pas lui même installé au sein de l'environnement la fonction ne pourra s'exécuter. Le runtime permet de faire le lien entre le code et la plateforme.
