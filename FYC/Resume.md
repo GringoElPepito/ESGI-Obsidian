@@ -11,4 +11,4 @@ Le serverless peut s'avérer très utile mais n'est clairement pas pertinent pou
 
 Le modèle le plus courant du serverless est le FaaS (Function as a Service). C'est le modèle de serverless que nous déploierons au cours des différents travaux pratiques de ce cours.
 
-Il est important de différencier l'informatique 
+Le serverless se construit sur plusieurs composants
