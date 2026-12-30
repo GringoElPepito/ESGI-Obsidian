@@ -8,3 +8,7 @@ Le serverless présente plusieurs avantages :
 - La mise à l'échelle automatique, il est possible d'augmenter la quantité de ressources allouées lorsque la charge de travail augmente.
 
 Le serverless peut s'avérer très utile mais n'est clairement pas pertinent pour tous les cas d'usages. Des systèmes se découpant en une multitude de composant peuvent être assez complexe à organiser en serverless.
+
+Le modèle le plus courant du serverless est le FaaS (Function as a Service). C'est le modèle de serverless que nous déploierons au cours des différents travaux pratiques de ce cours.
+
+Il est important de différencier l'informatique 
