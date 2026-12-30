@@ -1,7 +1,7 @@
 # Introduction
 # Serverless
 
-Le serverless 
+Le serverless est un modèle consistant à mettre disposition des clients des ressources qui sont allouées ou désallouées automatiquement en fonction de la charge pesant sur les services du client. 
 
 # Conteneurisation et orchestration
 
