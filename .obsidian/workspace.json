@@ -463,7 +463,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Sans titre 3.md",
+                "file": "FYC/Resume.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -471,7 +471,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Sans titre 3"
+              "title": "Resume"
             }
           }
         ],
@@ -534,7 +534,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 321.5
+    "width": 236.546875
   },
   "right": {
     "id": "4657410d733d48a7",
@@ -627,12 +627,12 @@
   },
   "active": "cdc5c2943a616b08",
   "lastOpenFiles": [
+    "Sans titre 3.md",
     "FYC/TP2-README.md.md",
     "FYC/TP2 - OpenWhisk.md",
     "FYC/Relecture.md",
     "Cloud Day/LinkedIn.md",
     "Sans titre 4.md",
-    "Sans titre 3.md",
     "Sans titre 2.md",
     "FYC/TP2.md",
     "FYC/Resume.md",
