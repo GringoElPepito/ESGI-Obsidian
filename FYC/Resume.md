@@ -7,4 +7,5 @@ Le serverless présente plusieurs avantages :
 - La facturation est calculé sur les ressources qui ont été réellement consommés par le client.
 - La mise à l'échelle automatique, il est possible d'augmenter la quantité de ressources allouées lorsque la charge de travail augmente.
 
-Le serverless permet
+Le serverless est partic
+Le serverless peut s'avérer très utile mais n'est clairement pas pertinent pour tous les cas d'usages.
