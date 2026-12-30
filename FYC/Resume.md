@@ -7,7 +7,7 @@ Le serverless présente plusieurs avantages :
 - La facturation est calculé sur les ressources qui ont été réellement consommés par le client.
 - La mise à l'échelle automatique, il est possible d'augmenter la quantité de ressources allouées lorsque la charge de travail augmente.
 
-Le serverless peut être utiliser de bien des manières comme des applications stateless et asynchrones, pour des charges imprévisibles et/ou ponctuelles, des traitements par lots, pour tâches planifiés, des API backend ou encore des automatisations. Le serverless permet de faciliter la construction d'application/système que l'on qualifie d'Event Driven qui on
+Le serverless peut être utiliser de bien des manières comme des applications stateless et asynchrones, pour des charges imprévisibles et/ou ponctuelles, des traitements par lots, pour tâches planifiés, des API backend ou encore des automatisations. Le serverless permet de faciliter la construction d'application/système que l'on qualifie d'Event Driven qui ont pour but de déclencher des actions lorsqu'un évènement se produit.
 Le serverless peut s'avérer très utile mais n'est clairement pas pertinent pour tous les cas d'usages. Des systèmes se découpant en une multitude de composant peuvent être assez complexe à organiser en serverless.
 
 Le modèle le plus courant du serverless est le FaaS (Function as a Service). C'est le modèle de serverless que nous déploierons au cours des différents travaux pratiques de ce cours.
