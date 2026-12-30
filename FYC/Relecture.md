@@ -1,0 +1,1 @@
+**Les Cgroup** (Control Groups) contrôlent la quantité de ressources qu'un processeur peur utiliser -> **Les Cgroup** (Control Groups) contrôlent la quantité de ressources qu'un processus peut utiliser

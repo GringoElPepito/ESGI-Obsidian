@@ -463,7 +463,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Sans titre 3.md",
+                "file": "FYC/TP2 - OpenWhisk.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -471,11 +471,28 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Sans titre 3"
+              "title": "TP2 - OpenWhisk"
+            }
+          },
+          {
+            "id": "8fed7b10b7ef130b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "FYC/Physique - Stockage, Calculs.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Physique - Stockage, Calculs"
             }
           }
         ],
-        "currentTab": 33
+        "currentTab": 34
       }
     ],
     "direction": "vertical"
@@ -625,19 +642,24 @@
       "obsidian-kanban:Create new board": false
     }
   },
-  "active": "cdc5c2943a616b08",
+  "active": "8fed7b10b7ef130b",
   "lastOpenFiles": [
-    "Sans titre 4.md",
-    "Sans titre 3.md",
-    "Sans titre 2.md",
-    "FYC/TP2.md",
-    "FYC/Resume.md",
-    "FYC/TP3 - KNative.md",
-    "FYC/TP3 - OpenFaaS.md",
-    "Cloud Day/Atelier RH.md",
-    "FYC/Setup TALOS.md",
+    "FYC/Orchestration.md",
     "FYC/Physique - Stockage, Calculs.md",
+    "FYC/Relecture.md",
+    "Cloud Day/LinkedIn.md",
+    "Cloud Day/Atelier RH.md",
     "FYC/Présentation équipe.md",
+    "FYC/Resume.md",
+    "FYC/TP2 - OpenWhisk.md",
+    "FYC/TP2-README.md.md",
+    "FYC/TP2.md",
+    "FYC/TP3 - OpenFaaS.md",
+    "FYC/TP3 - KNative.md",
+    "Sans titre 3.md",
+    "Sans titre 4.md",
+    "Sans titre 2.md",
+    "FYC/Setup TALOS.md",
     "FYC/Etat de l'art.md",
     "FYC/Fiche Scientifique.md",
     "FYC/Définition Cloud Computing.md",
@@ -648,11 +670,6 @@
     "TOEIC/Index & Passive invests.md",
     "TOEIC/New Oral.md",
     "Anglais.md",
-    "Projet Annuel - M2/Project Directory.md",
-    "AIOps/Lab-4b.md",
-    "AIOps/Brut.md",
-    "AIOps/Commande utile.md",
-    "AIOps/Lab-3.md",
     "AIOps",
     "Terraform",
     "DevSecOps",
