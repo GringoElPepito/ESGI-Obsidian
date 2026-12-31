@@ -534,7 +534,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 236.546875
+    "width": 200
   },
   "right": {
     "id": "4657410d733d48a7",
@@ -627,11 +627,12 @@
   },
   "active": "cdc5c2943a616b08",
   "lastOpenFiles": [
-    "FYC/Resume - Orchestration.md~",
-    "FYC/Resume - Instant Sécu.md~",
+    "FYC/Resume - Serverless.md",
+    "FYC/Resume - Réseau.md",
     "FYC/Resume - Orchestration.md",
     "FYC/Resume - Instant Sécu.md",
-    "FYC/Resume - Serverless.md",
+    "FYC/Resume - Orchestration.md~",
+    "FYC/Resume - Instant Sécu.md~",
     "Sans titre 3.md",
     "FYC/TP2-README.md.md",
     "FYC/TP2 - OpenWhisk.md",
@@ -665,7 +666,6 @@
     "attachments/Pasted image 20260720071551.png",
     "attachments/Pasted image 20260716234037.png",
     "Projet Annuel - M1/Installation/Proxmox",
-    "Projet Annuel - M2",
     "attachments/Pasted image 20260519145031.png",
     "attachments/Pasted image 20251124114936.png",
     "attachments/Pasted image 20251124105553.png",
