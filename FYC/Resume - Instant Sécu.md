@@ -3,11 +3,12 @@ Ce cours traite de la réalisation d'un cloud, mais comment parler de réalisati
 Pour la partie serverless, le but est de comprendre ce qu’implique le changement de paradigme. C’est désormais la responsabilité du fournisseur de sécuriser l’infrastructure, cependant le développeur reste responsable du code qui est produit et exécuté, des permissions accordées ainsi que du cycle de vie des données. L’enjeu pour le développeur se porte désormais plutôt sur la mise en place d’un processus sécurisé de bout en bout plus que la conception d’une architecture système et réseau sécurisée.
 
 Concernant la conteneurisation, le cours se concentre sur le cycle de vie d’un conteneur, de la construction de son image à son déploiement en production. Pour beaucoup la création d’une image de conteneur est une étape anodine. Dans les faits, ce n’est pas du tout le cas, une image construite sans prêter attention aux bonnes pratiques et qui est finalement déployée en environnement de production, peut exposer l’infrastructure à des failles critiques pouvant être exploité par un attaquant qui se fera un malin plaisir de mettre à mal votre infrastructure.
+
 Pour l’orchestration, on aborde 
 
 Au sujet de la virtualisation, nous expliquons l’importance de sécurisé le ou les hyperviseurs ainsi que les machines virtuelles y étant hébergés. Les hyperviseurs sont des éléments centraux pour toutes infrastructures informatiques, si un attaquant parvient à y accéder, alors celui-ci débloque un accès direct à l’intégralité des machines hébergées sur ces mêmes hyperviseurs.
 
-Celui sur la virtualisation montre que l'hyperviseur est une cible privilégiée, puisque sa compromission donne accès à toutes les machines hébergées. 
+Nous abordons aussi le stockage des données
 
 Celui sur le stockage traite de la protection des données, avec le contrôle d'accès, le chiffrement, le cloisonnement par niveau de sensibilité et la sauvegarde. 
 
