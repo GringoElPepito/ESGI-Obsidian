@@ -8,7 +8,7 @@ Pour l’orchestration, on aborde
 
 Au sujet de la virtualisation, nous expliquons l’importance de sécurisé le ou les hyperviseurs ainsi que les machines virtuelles y étant hébergés. Les hyperviseurs sont des éléments centraux pour toutes infrastructures informatiques, si un attaquant parvient à y accéder, alors celui-ci débloque un accès direct à l’intégralité des machines hébergées sur ces mêmes hyperviseurs.
 
-Nous abordons aussi le stockage des données, avec la multiplication des attaques, il n'a jamais été aussi primordiale de stocker ses données en toute sécurité. 
+Nous abordons aussi le stockage des données, avec la multiplication des attaques, il n'a jamais été aussi primordiale de stocker ses données en toute sécurité. Tout d'abord il est indispensable de mettre en place de la sauvegarde notamment en respectant la méthode 3-2-1-1-0 qui permet de garantir qu'au moins une copie des données restera hors d'atteinte en cas d'attaque de l'infrastructure. Il faut bien évidemment, complet 
 
 Celui sur le stockage traite de la protection des données, avec le contrôle d'accès, le chiffrement, le cloisonnement par niveau de sensibilité et la sauvegarde. 
 
