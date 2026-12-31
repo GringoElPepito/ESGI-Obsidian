@@ -463,7 +463,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "FYC/Resume - Instant Sécu.md",
+                "file": "FYC/Resume - Orchestration.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -471,7 +471,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Resume - Instant Sécu"
+              "title": "Resume - Orchestration"
             }
           }
         ],
@@ -627,10 +627,10 @@
   },
   "active": "cdc5c2943a616b08",
   "lastOpenFiles": [
+    "FYC/Resume - Instant Sécu.md",
     "FYC/Resume - Serverless.md",
     "FYC/Resume - Réseau.md",
     "FYC/Resume - Orchestration.md",
-    "FYC/Resume - Instant Sécu.md",
     "FYC/Resume - Orchestration.md~",
     "FYC/Resume - Instant Sécu.md~",
     "Sans titre 3.md",
