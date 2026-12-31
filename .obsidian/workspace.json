@@ -463,7 +463,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "FYC/Resume - Serverless.md",
+                "file": "FYC/Resume - Instant Sécu.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -471,7 +471,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Resume - Serverless"
+              "title": "Resume - Instant Sécu"
             }
           }
         ],
@@ -627,6 +627,11 @@
   },
   "active": "cdc5c2943a616b08",
   "lastOpenFiles": [
+    "FYC/Resume - Orchestration.md~",
+    "FYC/Resume - Instant Sécu.md~",
+    "FYC/Resume - Orchestration.md",
+    "FYC/Resume - Instant Sécu.md",
+    "FYC/Resume - Serverless.md",
     "Sans titre 3.md",
     "FYC/TP2-README.md.md",
     "FYC/TP2 - OpenWhisk.md",
@@ -635,7 +640,6 @@
     "Sans titre 4.md",
     "Sans titre 2.md",
     "FYC/TP2.md",
-    "FYC/Resume - Serverless.md",
     "FYC/TP3 - KNative.md",
     "FYC/TP3 - OpenFaaS.md",
     "Cloud Day/Atelier RH.md",
@@ -650,9 +654,6 @@
     "Sans titre 1.md",
     "AIOps/Lab-2b.md",
     "TOEIC/Index & Passive invests.md",
-    "TOEIC/New Oral.md",
-    "Anglais.md",
-    "Projet Annuel - M2/Project Directory.md",
     "AIOps",
     "Terraform",
     "DevSecOps",
@@ -665,7 +666,6 @@
     "attachments/Pasted image 20260716234037.png",
     "Projet Annuel - M1/Installation/Proxmox",
     "Projet Annuel - M2",
-    "FYC",
     "attachments/Pasted image 20260519145031.png",
     "attachments/Pasted image 20251124114936.png",
     "attachments/Pasted image 20251124105553.png",
