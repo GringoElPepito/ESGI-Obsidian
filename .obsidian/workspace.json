@@ -463,7 +463,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "FYC/Resume.md",
+                "file": "FYC/Resume - Serverless.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -471,7 +471,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Resume"
+              "title": "Resume - Serverless"
             }
           }
         ],
@@ -635,7 +635,7 @@
     "Sans titre 4.md",
     "Sans titre 2.md",
     "FYC/TP2.md",
-    "FYC/Resume.md",
+    "FYC/Resume - Serverless.md",
     "FYC/TP3 - KNative.md",
     "FYC/TP3 - OpenFaaS.md",
     "Cloud Day/Atelier RH.md",
