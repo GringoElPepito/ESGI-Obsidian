@@ -8,9 +8,9 @@ Pour l’orchestration, on aborde
 
 Au sujet de la virtualisation, nous expliquons l’importance de sécurisé le ou les hyperviseurs ainsi que les machines virtuelles y étant hébergés. Les hyperviseurs sont des éléments centraux pour toutes infrastructures informatiques, si un attaquant parvient à y accéder, alors celui-ci débloque un accès direct à l’intégralité des machines hébergées sur ces mêmes hyperviseurs.
 
-Nous abordons aussi le stockage des données, avec la multiplication des attaques, il n'a jamais été aussi primordiale de stocker ses données en toute sécurité. Tout d'abord il est indispensable de mettre en place de la sauvegarde notamment en respectant la méthode 3-2-1-1-0 qui permet de garantir qu'au moins une copie des données restera hors d'atteinte en cas d'attaque de l'infrastructure. Il faut bien évidemment accompagné cela avec du chiffrement un contrôle d'accès fin pour s'assurer que seules les personnes autorisées puissent accéder aux données stockées. Enfin il est aussi possible d'intégrer des vérifications régulières des empreintes
+Nous abordons aussi le stockage des données, avec la multiplication des attaques, il n'a jamais été aussi primordiale de stocker ses données en toute sécurité. Tout d'abord il est indispensable de mettre en place de la sauvegarde notamment en respectant la méthode 3-2-1-1-0 qui permet de garantir qu'au moins une copie des données restera hors d'atteinte en cas d'attaque de l'infrastructure. Il faut bien évidemment accompagné cela avec du chiffrement un contrôle d'accès fin pour s'assurer que seules les personnes autorisées puissent accéder aux données stockées. Enfin il est aussi possible d'intégrer des vérifications régulières des empreintes des données ainsi que des tests de sauvegardes pour valider que les données enregistrées sont exploitables.
 
-Celui sur le stockage traite de la protection des données, avec le contrôle d'accès, le chiffrement, le cloisonnement par niveau de sensibilité et la sauvegarde. 
+Sur la partie portant sur la couche physique, on aborde l'importance qu'à le matériel
 
 Enfin, celui sur la couche physique rappelle que toute la sécurité logicielle repose sur le matériel, avec des équipements à jour, des interfaces protégées et la redondance de l'alimentation et du refroidissement.
 
