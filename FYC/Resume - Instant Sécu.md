@@ -12,5 +12,5 @@ Nous abordons aussi le stockage des données, avec la multiplication des attaque
 
 Sur la partie portant sur la couche physique, on aborde l'importance qu'à le matériel concernant la sécurité de l'infrastructure. En effet, la différence entre une faille logiciel et une faille matériel est que la seconde est généralement bien plus délicate à traiter, voire même dans certains cas totalement impossible à corriger. De plus, les configurations du matériel (BIOS/UEFI) peuvent eux aussi influer quant à la sécurité de l'infrastructure notamment avec le SecureBoot qui permet de s'assurer qu'aucun code malveillant n'est exécuté au démarrage de la machine. Mais ce n'est pas tout, il est aussi important de prendre en compte l'alimentation qui doit être redondé et si possible utilisé des onduleurs ainsi que du refroidissement qui est tout aussi crucial car sans lui l'infrastructure pourrait rencontrer des pannes matériels.
 
-Enfin, sur la partie
+Enfin, la dernière section concerne le réseau, ce qui n'est clairement pas une mince affaire. La très grande majorité des systèmes sont connectés en réseau, ce qui étend 
 
