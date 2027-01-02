@@ -13,4 +13,15 @@
 
 Temps vidéo :
 - Intro 6min
-- 
+- Cadrage et définitions 18min - Julien
+- Instant sécu serverless 7min - Raf
+- Conteneurisation 14min - Alexis
+- Instant sécu Conteneurisation & Orchestration 12min - Raf
+- Instant sécu Virtualisation 12min30 - Raf
+- Physique 20min - Miguel
+- Stockage P1 16min - Miguel
+- Stockage P2 11min30 - Miguel
+
+18+7+14+12+12"30+20+16+11"30
+
+87 + 24 = 117min
