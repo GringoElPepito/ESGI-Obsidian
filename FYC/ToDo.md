@@ -9,3 +9,8 @@
 - [ ] Revalider/Refaire TP3 -> Modifier l'existant si besoin
 - [ ] Trouver le format adapter et poster TP2 sur Moodle
 - [ ] Réviser la fiche scientifique
+
+
+Temps vidéo :
+- Intro 6min
+- 
