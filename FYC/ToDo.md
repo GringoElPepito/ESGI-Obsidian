@@ -4,7 +4,7 @@
 	- [ ] Haute Disponibilité
 	- [ ] Exposition des services
 	- [ ] Sécurisation de l'exposition réseau
-- [ ] Repasser sur le poster scientifique
+- [x] Repasser sur le poster scientifique
 - [ ] Revalider/Refaire TP1 -> Modifier l'existant si besoin
 - [ ] Revalider/Refaire TP3 -> Modifier l'existant si besoin
 - [ ] Trouver le format adapter et poster TP2 sur Moodle
