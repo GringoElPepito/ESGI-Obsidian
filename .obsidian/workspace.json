@@ -497,7 +497,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "FYC/Réseau.md",
+                "file": "FYC/ToDo.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -505,7 +505,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Réseau"
+              "title": "ToDo"
             }
           }
         ],
@@ -661,6 +661,7 @@
   },
   "active": "f3167122cbaccc9f",
   "lastOpenFiles": [
+    "FYC/Réseau.md",
     "FYC/Relecture.md",
     "Sans titre 5.md",
     "FYC/ToDo.md",
@@ -686,7 +687,6 @@
     "FYC/Etat de l'art.md",
     "FYC/Fiche Scientifique.md",
     "FYC/Définition Cloud Computing.md",
-    "FYC/Note poster scientifique.md",
     "AIOps",
     "Terraform",
     "DevSecOps",
